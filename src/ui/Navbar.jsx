@@ -198,18 +198,6 @@ United Arab Emirates</p>
               </div>
               <p className="text-base sm:text-lg text-gray-700 font-medium break-all">info@nextechgtfz.com</p>
             </div>
-
-            <div className="flex justify-center items-center gap-4 pt-2">
-              <a href="https://web.facebook.com/profile.php?id=61595294197455" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-10 h-10 rounded-full bg-white border border-primary/20 flex items-center justify-center text-secondary hover:text-primary transition-colors">
-                <FaFacebookF size={16} />
-              </a>
-              <a href="https://www.instagram.com/nexttech435/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 rounded-full bg-white border border-primary/20 flex items-center justify-center text-secondary hover:text-primary transition-colors">
-                <FaInstagram size={16} />
-              </a>
-              <a href="https://x.com/nexttech22" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" className="w-10 h-10 rounded-full bg-white border border-primary/20 flex items-center justify-center text-secondary hover:text-primary transition-colors">
-                <FaTwitter size={16} />
-              </a>
-            </div>
           </div>
 
           <div className="flex justify-center py-6 pb-16">
