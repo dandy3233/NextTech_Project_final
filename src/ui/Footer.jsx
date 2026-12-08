@@ -35,11 +35,16 @@ const Footer = () => {
   };
 
   return (
+    // <footer className={`bg-secondary text-gray-400 px-6 font-sans relative z-10 ${isHomePage
+    //     ? 'py-12 -mt-20 md:mt-28 lg:pt-[21rem] lg:px-8 xl:px-36 2xl:px-40' // Spacing for Home Page (with card overlap)
+    //     : 'py-12 mt-0 lg:px-8 xl:px-44'                 // Spacing for all other pages (clean look)
+    //   }`}>
     <footer className={`bg-secondary text-gray-400 px-6 font-sans relative z-10 ${isHomePage
-        ? 'py-12 -mt-20 md:mt-28 lg:pt-[21rem] lg:px-8 xl:px-36 2xl:px-40' // Spacing for Home Page (with card overlap)
-        : 'py-12 mt-0 lg:px-8 xl:px-44'                 // Spacing for all other pages (clean look)
-      }`}>
-      <div className="max-w-[96.875rem] mt-[10rem] md:mt-0 mx-auto">
+    ? "py-12 -mt-20 md:mt-28 lg:pt-[21rem] 2xl:pt-[15rem] lg:px-8 xl:px-36 2xl:px-40 before:content-[''] before:absolute before:inset-x-0 before:bottom-full before:bg-secondary before:pointer-events-none before:h-96 md:before:h-32 lg:before:h-24"
+    : 'py-12 mt-0 lg:px-8 xl:px-44'
+  }`}>
+      {/* <div className="max-w-[96.875rem] mt-[10rem] md:mt-0 mx-auto"> */}
+      <div className={`max-w-[96.875rem] mx-auto ${isHomePage ? 'mt-[10rem] md:mt-0' : 'mt-0'}`}>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
 
           {/* Column 1: Info & Social Media */}
