@@ -70,11 +70,20 @@ export default function PortfolioSection() {
       }
     };
 
+    const onClick = (e) => {
+      if (hasMoved) {
+        e.preventDefault();
+        e.stopPropagation();
+        hasMoved = false;
+      }
+    };
+
     el.addEventListener("wheel", onWheel, { passive: false });
     el.addEventListener("mousedown", onMouseDown);
     el.addEventListener("mouseleave", onMouseLeave);
     el.addEventListener("mouseup", onMouseUp);
     el.addEventListener("mousemove", onMouseMove);
+    el.addEventListener("click", onClick, true);
 
     return () => {
       el.removeEventListener("wheel", onWheel);
@@ -82,6 +91,7 @@ export default function PortfolioSection() {
       el.removeEventListener("mouseleave", onMouseLeave);
       el.removeEventListener("mouseup", onMouseUp);
       el.removeEventListener("mousemove", onMouseMove);
+      el.removeEventListener("click", onClick, true);
     };
   }, []);
 
@@ -187,7 +197,7 @@ export default function PortfolioSection() {
               key={index}
               className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${
                 activeDotIndex === index
-                  ? "bg-[#1e3a5f] scale-125 shadow-md"
+                  ? "bg-[#1e3a5f] shadow-md"
                   : "bg-sky-200"
               }`}
             />

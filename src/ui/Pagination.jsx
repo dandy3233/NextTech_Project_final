@@ -62,7 +62,7 @@ function Pagination({ items, itemsPerPage, currentPage, onPageChange, onDataUpda
       <button
         onClick={() => onPageChange(currentPage - 1)}
         disabled={currentPage === 1}
-        className={`${baseBtn} bg-white text-black hover:bg-primary hover:text-white disabled:opacity-40 disabled:cursor-not-allowed`}
+        className={`${baseBtn} bg-white text-black enabled:hover:bg-primary enabled:hover:text-white disabled:opacity-40 disabled:cursor-not-allowed`}
       >
         <BiSolidArrowToLeft className={iconSize} />
       </button>
@@ -87,7 +87,7 @@ function Pagination({ items, itemsPerPage, currentPage, onPageChange, onDataUpda
       <button
         onClick={() => onPageChange(currentPage + 1)}
         disabled={currentPage === totalPages}
-        className={`${baseBtn} bg-white text-black hover:bg-[#00ACC1] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed`}
+        className={`${baseBtn} bg-white text-black enabled:hover:bg-[#00ACC1] enabled:hover:text-white disabled:opacity-40 disabled:cursor-not-allowed`}
       >
         <BiArrowToRight className={iconSize} />
       </button>

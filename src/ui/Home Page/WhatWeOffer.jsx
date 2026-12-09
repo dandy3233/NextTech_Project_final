@@ -153,7 +153,7 @@ export default function WhyWeOffer() {
                       <span
                         key={dotIdx}
                         className={`rounded-full transition-all duration-300 ${dotIdx === currentPage
-                          ? "w-2.5 h-2.5 bg-[#1e3a5f] shadow-md scale-125"
+                          ? "w-2.5 h-2.5 bg-[#1e3a5f] shadow-md"
                           : "w-2 h-2 bg-sky-200"
                           }`}
                       />

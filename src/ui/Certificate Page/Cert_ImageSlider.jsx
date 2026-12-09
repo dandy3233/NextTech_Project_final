@@ -49,7 +49,7 @@ export default function CertificateHero({ certificateImages = [] }) {
               onClick={() => setCurrentPage(idx)}
               className={`w-2 h-2 2xl:w-2.5 2xl:h-2.5 rounded-full transition-all duration-300 ${
                 idx === currentPage
-                  ? "bg-[#1e3a5f] scale-125 shadow-md"
+                  ? "bg-[#1e3a5f] shadow-md"
                   : "bg-sky-200 hover:bg-sky-300 hover:scale-110"
               }`}
               aria-label={`Slide ${idx + 1}`}

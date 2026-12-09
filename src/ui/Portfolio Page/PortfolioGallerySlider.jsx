@@ -63,7 +63,7 @@ export default function PortfolioGallerySlider({ images = [] }) {
                 w-2.5 lg:w-2.5 h-2.5 lg:h-2.5 xl:w-3 xl:h-3 rounded-full
                 transition-all duration-300
                 ${currentIndex === idx
-                  ? "bg-[#1e3a5f] scale-125 shadow-md"
+                  ? "bg-[#1e3a5f] shadow-md"
                   : "bg-sky-200 hover:bg-sky-300 hover:scale-110"
                 }
               `}

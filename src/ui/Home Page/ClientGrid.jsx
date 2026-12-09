@@ -205,7 +205,7 @@ const PAGE_LIMIT =
                       onClick={() => handlePageChange(index)}
                       aria-label={`Go to page ${index + 1}`}
                       title={`Page ${index + 1}`}
-                      className={`w-2.5 h-2.5 transition-all duration-300 rounded-full ${currentPage === index ? 'bg-[#1e3a5f] scale-125 shadow-md' : 'bg-sky-200 hover:bg-sky-300 hover:scale-110'
+                      className={`w-2.5 h-2.5 transition-all duration-300 rounded-full ${currentPage === index ? 'bg-[#1e3a5f] shadow-md' : 'bg-sky-200 hover:bg-sky-300 hover:scale-110'
                         }`}
                     />
                   ))}

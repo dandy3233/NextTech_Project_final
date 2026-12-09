@@ -18,7 +18,10 @@ export const useCounters = (params) => {
     const { data = [], isLoading: loading, error, refetch: refresh } = useQuery({
         queryKey: ['counters', params],
         queryFn: () => getCounters(params),
-        select: (result) => (Array.isArray(result) ? result : []),
+        select: (result) =>
+            (Array.isArray(result) ? result : []).filter(
+                (item) => item.status === 'Active'
+            ),
     });
 
     return { data, loading, error, refresh };
