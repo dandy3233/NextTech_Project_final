@@ -4,7 +4,7 @@ import {
   FaFacebookF, FaTwitter, FaBehance, FaInstagram, FaGlobe, FaChevronRight
 } from 'react-icons/fa';
 import FooterModal from './Home Page/FooterModal';
-import { useState, useMemo } from 'react';
+import { useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useServices } from '../hooks/useServiceHooks';
 
@@ -15,13 +15,7 @@ const Footer = () => {
 
   // Fetch real services from API
   const { data: allServices } = useServices();
-
-  // Pick 5 random services (stable per render, recalculates when services load)
-  const randomServices = useMemo(() => {
-    if (!allServices || allServices.length === 0) return [];
-    const shuffled = [...allServices].sort(() => Math.random() - 0.5);
-    return shuffled.slice(0, 5);
-  }, [allServices]);
+  const services = allServices?.slice(0, 5) || [];
 
   // Check if current page is the Home page
   const isHomePage = location.pathname === '/';
@@ -88,9 +82,9 @@ const Footer = () => {
           <div className="lg:pl-10">
             <h4 className="text-gray-300 font-bold text-xl mb-8 lg:text-2xl tracking-tight">Our Service</h4>
             <ul className="space-y-5 text-[15px]">
-              {randomServices.map((item) => (
+              {services.map((item) => (
                 <li key={item.id}>
-                  <a href={`/service/${item.id}`} className="hover:text-white transition-colors">{item.title}</a>
+                  <a href="/service" className="hover:text-white transition-colors">{item.title}</a>
                 </li>
               ))}
             </ul>

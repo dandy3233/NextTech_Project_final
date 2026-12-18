@@ -3,7 +3,7 @@ import { FaArrowLeft, FaArrowRight } from 'react-icons/fa';
 import { heroSlides } from '../../data/HomePageData.js';
 import { IoIosArrowForward } from "react-icons/io";
 import heroBg from "/HomePageImages/Home-Hero-Section-Cover-Image.png";
-import { Link } from "react-router-dom";
+// import { Link } from "react-router-dom";
 import Button from "../Button.jsx";
 const Hero = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
