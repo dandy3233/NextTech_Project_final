@@ -5,6 +5,7 @@ import {
 } from "react-icons/md";
 import { FaRegCalendarCheck } from "react-icons/fa";
 import { formatLongDate } from "../../utils/dataNormalization";
+import PortfolioGallerySlider from "../Portfolio Page/PortfolioGallerySlider";
 
 function BlogContent({ post }) {
     if (!post) return null;
@@ -45,16 +46,8 @@ function BlogContent({ post }) {
                 {post.descriptionTwo && <p>{post.descriptionTwo}</p>}
 
                 {post.images && post.images.length > 0 && (
-                    <div className="grid grid-cols-1 gap-6 md:grid-cols-2 py-2">
-                        {post.images.map((img, index) => (
-                            <div key={index} className="relative overflow-hidden rounded-lg aspect-[16/10] w-full">
-                                <img
-                                    src={img}
-                                    alt={`Detail ${index + 1}`}
-                                    className="h-full w-full object-cover"
-                                />
-                            </div>
-                        ))}
+                    <div className="py-2">
+                        <PortfolioGallerySlider key={post._id} images={post.images} maxItemsPerView={2} />
                     </div>
                 )}
 
@@ -67,6 +60,7 @@ function BlogContent({ post }) {
 
 BlogContent.propTypes = {
     post: PropTypes.shape({
+        _id: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
         imageCover: PropTypes.string,
         title: PropTypes.string,
         author: PropTypes.string,

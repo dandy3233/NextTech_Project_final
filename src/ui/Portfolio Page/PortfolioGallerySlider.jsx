@@ -3,22 +3,22 @@ import PropTypes from "prop-types";
 
 /**
  * Responsive image gallery slider with dot pagination.
- * Breakpoints: xl/lg → 3 cols, sm/md → 2 cols, xs → 1 col.
+ * Breakpoints: xl/lg → up to maxItemsPerView (default 3) cols, sm/md → 2 cols, xs → 1 col.
  */
-export default function PortfolioGallerySlider({ images = [] }) {
+export default function PortfolioGallerySlider({ images = [], maxItemsPerView = 3 }) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [itemsPerView, setItemsPerView] = useState(1);
 
   useEffect(() => {
     const updateView = () => {
-      if (window.innerWidth >= 1024) setItemsPerView(3);
-      else if (window.innerWidth >= 640) setItemsPerView(2);
+      if (window.innerWidth >= 1024) setItemsPerView(Math.min(3, maxItemsPerView));
+      else if (window.innerWidth >= 640) setItemsPerView(Math.min(2, maxItemsPerView));
       else setItemsPerView(1);
     };
     updateView();
     window.addEventListener("resize", updateView);
     return () => window.removeEventListener("resize", updateView);
-  }, []);
+  }, [maxItemsPerView]);
 
   if (!images.length) return null;
 
@@ -78,4 +78,5 @@ export default function PortfolioGallerySlider({ images = [] }) {
 
 PortfolioGallerySlider.propTypes = {
   images: PropTypes.arrayOf(PropTypes.string),
+  maxItemsPerView: PropTypes.number,
 };

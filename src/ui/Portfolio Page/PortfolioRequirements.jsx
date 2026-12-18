@@ -12,7 +12,7 @@ export default function PortfolioRequirements({ requirements = [] }) {
       </h2>
       <div className="grid grid-cols-1 md:grid-cols-2 ml-3 md:ml-0 gap-6">
         {requirements.map((req, idx) => (
-          <div key={idx} className="flex gap-3 items-start">
+          <div key={idx} className="flex gap-3 items-center">
             <VscStarFull className="w-4 h-4 text-cyan-500 flex-shrink-0" />
             <p className="text-gray-700 text-sm xs:text-base sm:text-lg md:text-base lg:text-sm xl:text-base 2xl:text-lg leading-relaxed">
               {req}

@@ -75,7 +75,7 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={social.name || "Social Media"}
-                    className="text-tertiary hover:text-primary text-lg transition-all"
+                    className="text-tertiary hover:text-white text-lg transition-all"
                   >
                     {iconMap[social.icon]}
                   </a>
@@ -86,11 +86,11 @@ const Footer = () => {
 
           {/* Column 2: Service Categories */}
           <div className="lg:pl-10">
-            <h4 className="text-white font-bold text-xl mb-8 uppercase tracking-tight">Our Service</h4>
+            <h4 className="text-gray-300 font-bold text-xl mb-8 lg:text-2xl tracking-tight">Our Service</h4>
             <ul className="space-y-5 text-[15px]">
               {randomServices.map((item) => (
                 <li key={item.id}>
-                  <a href={`/service/${item.id}`} className="hover:text-primary transition-colors">{item.title}</a>
+                  <a href={`/service/${item.id}`} className="hover:text-white transition-colors">{item.title}</a>
                 </li>
               ))}
             </ul>
@@ -98,11 +98,11 @@ const Footer = () => {
 
           {/* Column 3: Quick Links */}
           <div className="lg:pl-10">
-            <h4 className="text-white font-bold text-xl mb-8 uppercase tracking-tight">Quick Link</h4>
+            <h4 className="text-gray-300 font-bold text-xl mb-8 lg:text-2xl tracking-tight">Quick Link</h4>
             <ul className="space-y-5 text-[15px]">
               {quickLinks.map((link) => (
                 <li key={link.id}>
-                  <a href={link.link} className="hover:text-primary transition-colors">{link.name}</a>
+                  <a href={link.link} className="hover:text-white transition-colors">{link.name}</a>
                 </li>
               ))}
             </ul>
@@ -110,7 +110,7 @@ const Footer = () => {
 
           {/* Column 4: Newsletter */}
           <div className="space-y-6 relative">
-            <h4 className="text-white font-bold text-xl uppercase tracking-tight">{newsletter.title}</h4>
+            <h4 className="text-gray-300 font-bold text-xl lg:text-2xl tracking-tight">{newsletter.title}</h4>
             <p className="text-[15px] leading-relaxed text-tertiary">{newsletter.subtitle}</p>
 
             <button
@@ -136,7 +136,7 @@ const Footer = () => {
         {/* Bottom Copyright */}
         <div className="border-t border-gray-600 mt-16 pt-4 text-center text-sm">
           <p>
-            2026 © All rights reserved by <span className="text-primary font-semibold">Next-Tech</span>
+            2026 © All rights reserved by <span className="text-primary font-semibold">GA Soft</span>
           </p>
         </div>
       </div>

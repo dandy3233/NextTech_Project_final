@@ -120,7 +120,7 @@ const Testimonials = () => {
 
                   {/* Testimonial Text */}
                   <p className="text-[#737A83] text-base md:text-[17px] leading-relaxed mb-8">
-                    &quot;{item.testimony}&quot;
+                    {item.testimony}
                   </p>
 
                   {/* Stars Section */}

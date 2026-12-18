@@ -29,7 +29,7 @@ export const footerData = {
     { id: 6, name: "News", link: "/news" }
   ],
   newsletter: {
-    title: "Subscribe now",
+    title: "Subscribe to Our Tech Insights",
     subtitle: "Get early access to new features and exclusive service"
   }
 };
